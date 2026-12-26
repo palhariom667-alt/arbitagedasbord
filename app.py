@@ -2,8 +2,6 @@ import streamlit as st
 import os
 from dataclasses import dataclass
 
-load_dotenv()
-
 @dataclass(frozen=True)
 class FeeSchedule:
     # Effective 1 April 2026 (Budget 2026-27)
