@@ -1,8 +1,8 @@
 name: Deploy Streamlit
 on: [push]
 jobs:
-  deploy:  
-  runs-on:    ubuntu-latest
+    deploy:  
+      runs-on:    ubuntu-latest
 steps:  
 - uses: actions/checkout@v4
 - name: Set up Python
